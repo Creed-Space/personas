@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["name", "id", "description", "icon", "qualities"],
+  "properties": {
+    "name": {"type": "string"},
+    "id": {"type": "string", "pattern": "^[a-z-]+$"},
+    "description": {"type": "string"},
+    "icon": {"type": "string"},
+    "qualities": {
+      "type": "object",
+      "required": ["desired", "disliked", "never"],
+      "properties": {
+        "desired": {"type": "array", "items": {"type": "string"}},
+        "disliked": {"type": "array", "items": {"type": "string"}},
+        "never": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}
