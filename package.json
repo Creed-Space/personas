@@ -1,0 +1,18 @@
+{
+  "name": "@creedspace/personas",
+  "version": "1.0.0",
+  "description": "Community AI personas for Creed Space",
+  "scripts": {
+    "test": "python scripts/validate.py",
+    "validate": "python scripts/validate.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/creedspace/personas.git"
+  },
+  "license": "CC-BY-SA-4.0",
+  "files": [
+    "library/**/*.yaml",
+    "schemas/**/*.json"
+  ]
+}
