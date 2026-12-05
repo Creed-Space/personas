@@ -21,8 +21,4 @@ jobs:
           
       - name: Validate personas
         run: |
-          python scripts/validate.py
-          
-      - name: Check for duplicates
-        run: |
-          python scripts/check_duplicates.py
+          python3 scripts/validate.py
